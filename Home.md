@@ -11,3 +11,5 @@
 - 올리는 branch는 무조건 본인의 branch에만 올리며, master 브랜치에 직접 올리기 절대 금지.
 
 4. 본인의 branch에 push한 이후에 merge는 master가 직접 진행.
+
+5. 본인의 branch에 push후 master에서 merge를 한 후에 master의 branch에서 pull 한 후 싱크를 맞춰야 함.
